@@ -41,7 +41,7 @@ WordPress · WooCommerce · Elementor · custom PHP plugins (Orbit Care, Orbit R
 
 This repository documents the project (README + screenshots + live link). The WordPress installation, database and credentials are intentionally not included. Custom plugin source can be added on request.
 
-University e-commerce project at COMSATS University Islamabad, built by **Muhammad Khubaib** and **Sudais Khan**.
+University e-commerce project at COMSATS University Islamabad, built by **Muhammad Khubaib**.
 
 ## Author
 
